@@ -1,4 +1,4 @@
-FROM buildpack-deps:noble-curl
+FROM buildpack-deps:trixie-curl
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     jq u2f-host git openssh-client \
